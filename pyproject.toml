@@ -1,0 +1,18 @@
+[project]
+name = "attendance-system"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [
+    "deepface",
+    "opencv-python",
+    "tf-keras",
+    "numpy",
+    "pandas",
+    "tf-keras",
+    "pillow",
+    "tqdm",
+]
+
+[project.scripts]
+register   = "register:main"
+attendance = "attendance:main"
